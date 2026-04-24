@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Tablas de Verdad</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Generador de Tablas de Verdad</h1>
+    <p>Escribe una expresión lógica usando los operadores</p>
+
+    <div class="input-box">
+        <input type="text" id="expression" placeholder="Ej: ~(p ∧ q) ∨ r ↔ (p → ~r)">
+        <button onclick="generateTable()">Generar Tabla</button>
+    </div>
+
+    <div class="main">
+
+        <!-- TABLA DE OPERADORES -->
+        <div class="operators">
+            <h2>Operadores Disponibles</h2>
+            <table>
+                <tr>
+                    <th>Operación</th>
+                    <th>Operador</th>
+                </tr>
+                <tr><td>Negación</td><td>~</td></tr>
+                <tr><td>Conjunción</td><td>∧</td></tr>
+                <tr><td>Disyunción</td><td>∨</td></tr>
+                <tr><td>Condicional</td><td>→</td></tr>
+                <tr><td>Bicondicional</td><td>↔</td></tr>
+                <tr><td>NAND</td><td>↑</td></tr>
+                <tr><td>NOR</td><td>↓</td></tr>
+                <tr><td>XOR</td><td>⊕</td></tr>
+            </table>
+        </div>
+
+        <!-- TABLA RESULTADO -->
+        <div class="result">
+            <h2>Tabla de Verdad</h2>
+            <table id="truthTable"></table>
+        </div>
+
+    </div>
+
+</body>
+
+<script src="js/script.js"></script>
+</html>
